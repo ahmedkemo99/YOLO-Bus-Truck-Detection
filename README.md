@@ -6,6 +6,9 @@ fine-tunes **YOLO11n** on the Open Images bus/truck subset and wraps it in a
 small demo that takes an image URL or an uploaded photo and returns the
 annotated image with every vehicle boxed and labelled.
 
+![Image URL tab](assets/yolo_gui_url.png)
+![Upload image tab](assets/yolo_gui_file.png)
+
 ## Results (validation, from the training run)
 
 Trained for **5 epochs** on **12,439** training images and validated on
